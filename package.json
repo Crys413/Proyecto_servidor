@@ -1,0 +1,16 @@
+{
+  "name": "proyecto_servidor",
+  "version": "1.0.0",
+  "description": "Este es un proyecto backend desarrollado con Node.js y Express.js que gestiona una lista de estudiantes almacenada de forma local (en memoria/hardcoded).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
